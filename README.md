@@ -1,43 +1,31 @@
+<h1 align="center">👋 Hey there!</h1>
 
-<h1 align="center">Hi 👋, I'm Álvaro</h1>
+<p align="center">
+  <a href="https://acampillos.github.io/"><img src="https://img.shields.io/badge/Website-acampillos.github.io-0a4fd6?style=flat&logo=googlechrome&logoColor=white"/></a>
+  <a href="https://www.linkedin.com/in/alvarocampillosdelgado/"><img src="https://img.shields.io/badge/LinkedIn-alvarocampillosdelgado-0A66C2?style=flat&logo=linkedin&logoColor=white"/></a>
+</p>
 
-I am a Data Scientist specialized in NLP, generative AI and full-stack data solutions. I like working on cool stuff from various domains, including large language models (LLMs), machine learning, image and video diffusion and data analytics.
+Nice to see you here! I'm Álvaro, a **Machine Learning Engineer** with a passion for **LLM systems** and **Machine Learning**. For the past 4 years, I have worked on machine learning and generative AI, moving an idea all the way from a first sketch to production.
 
-Feel free to look at any of my projects and reach out! 
+### 🧑 What I do
 
+- 🤖 **LLM engineering:** prompt and context engineering, RAG, tool calling, evaluation, fine-tuning
+- 🧠 **AI agents:** multi-agent systems, orchestration, planning, human-in-the-loop (OpenAI Agents SDK, LangChain)
+- 💬 **NLP:** classification, embeddings, topic modelling, NER (SentenceTransformers, spaCy)
+- 📊 **Machine learning:** gradient boosting, time series, explainability, experiment tracking (XGBoost, MLflow, Optuna)
+- 🎨 **Generative AI:** image and video generation (Diffusers, ComfyUI, Stable Diffusion, FLUX)
+- 🛠️ **Tools:** Python, SQL, PySpark, Docker, Git
 
-## 💻 Stack
+### 🚀 Projects
 
-### LLMs
+- 💬 [**social-media-nlp**](https://github.com/acampillos/social-media-nlp): BERT-style models against Small Language Models (SLMs) for sentiment analysis.
+- 🩺 [**sepsis-prediction**](https://github.com/acampillos/sepsis-prediction): early prediction of sepsis in ICU patients with gradient boosting and recurrent neural networks.
 
-![Transformers](https://img.shields.io/badge/Transformers-FF6F00?style=for-the-badge&logo=huggingface&logoColor=white)
-![OpenAI](https://img.shields.io/badge/openai-412991?style=for-the-badge&logo=openai&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-00A67C?style=for-the-badge&logo=langchain&logoColor=white)
+### 🏆 Fun with competitions
 
-### Deep Learning
+- 🥈 2nd place, **Escape Data Room** by VASS. 300+ participants. [Post](https://www.linkedin.com/feed/update/urn:li:activity:6951252190002868224/)
+- 🏅 6th place, **Zero Deforestation Mission** by NUWE and Schneider Electric. 200+ teams. [Post](https://www.linkedin.com/feed/update/urn:li:activity:7010886398316568576/)
 
-![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=Keras&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white)
+### 🤝 Let's connect
 
-### Machine Learning
-
-![Scikit-learn](https://img.shields.io/badge/scikit_learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-2C2D72?style=for-the-badge&logo=pandas&logoColor=white)
-![Numpy](https://img.shields.io/badge/Numpy-777BB4?style=for-the-badge&logo=numpy&logoColor=white)
-![Scipy](https://img.shields.io/badge/SciPy-654FF0?style=for-the-badge&logo=SciPy&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-27338e?style=for-the-badge&logo=OpenCV&logoColor=white)
-![MLFlow](https://img.shields.io/badge/MLFlow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white)
-
-### Software Engineering
-
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) 
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-![Gradio](https://img.shields.io/badge/Gradio-FF6F00?style=for-the-badge&logo=gradio&logoColor=white)
-![Git](https://img.shields.io/badge/GIT-E44C30?style=for-the-badge&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![AWS](https://img.shields.io/badge/aws-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-
-## 👥 Connect with me
-
-<a href="https://www.linkedin.com/in/alvarocampillosdelgado/" target="_blank"><img alt="LinkedIn" src="https://img.shields.io/badge/linkedin-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+Say hello on [LinkedIn](https://www.linkedin.com/in/alvarocampillosdelgado/). 👋
