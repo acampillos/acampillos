@@ -11,12 +11,12 @@ Want to know more? Visit my [website](https://acampillos.github.io/).
 
 ### 🧑 What I do
 
-- **LLM engineering:** prompt and context engineering, RAG, tool calling, evaluation, fine-tuning
-- **AI agents:** multi-agent systems, orchestration, planning, human-in-the-loop (OpenAI Agents SDK, LangChain)
-- **NLP:** classification, embeddings, topic modelling, NER (SentenceTransformers, spaCy)
-- **Machine learning:** gradient boosting, time series, explainability, experiment tracking (XGBoost, MLflow, Optuna)
-- **Generative AI:** image and video generation (Diffusers, ComfyUI, Stable Diffusion, FLUX)
-- **Tools:** Python, SQL, PySpark, Docker, Git
+- **LLM engineering:** prompt and context engineering, RAG, tool calling, evaluation, fine-tuning (Transformers, OpenAI, AWS Bedrock Claude)
+- **AI agents:** multi-agent systems, orchestration, tool calling, planning, human-in-the-loop (OpenAI Agents SDK, LangChain)
+- **NLP:** classification, embeddings, topic modelling, entity matching, NER (SentenceTransformers, spaCy, NLTK)
+- **Machine learning:** gradient boosting, clustering, explainability, time series, experiment tracking, model and prompt registries, data lineage, cost monitoring (XGBoost, Prophet, Optuna, MLflow)
+- **Generative AI:** image and video generation (Diffusers, ComfyUI, Stable Diffusion, FLUX, fal.ai)
+- **Engineering and tools:** Python, Databricks, PySpark, Git, AI coding tools
 
 ### 🚀 Projects
 
