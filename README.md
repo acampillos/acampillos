@@ -16,7 +16,7 @@ Want to know more? Visit my [website](https://acampillos.github.io/).
 - **NLP:** classification, embeddings, topic modelling, entity matching, NER (SentenceTransformers, spaCy, NLTK)
 - **Machine learning:** gradient boosting, clustering, explainability, time series, experiment tracking, model and prompt registries, data lineage, cost monitoring (XGBoost, Prophet, Optuna, MLflow)
 - **Generative AI:** image and video generation (Diffusers, ComfyUI, Stable Diffusion, FLUX, fal.ai)
-- **Engineering and tools:** Python, Databricks, PySpark, Git, AI coding tools
+- **Engineering and tools:** Python, Databricks, PySpark, Git, agentic coding (Claude Code, opencode)
 
 ### 🚀 Projects
 
