@@ -5,7 +5,7 @@
   <a href="https://acampillos.github.io/"><img src="https://img.shields.io/badge/-Website-0a4fd6?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
 </p>
 
-Nice to see you here! I'm Álvaro, a **Machine Learning Engineer** with a passion for **LLM systems** and **Machine Learning**. For the past 4 years, I have worked on machine learning and generative AI, moving an idea all the way from a first sketch to production.
+Nice to see you here! I'm Álvaro, a **Senior Machine Learning Engineer** with a passion for **LLM systems** and **Machine Learning**. For the past 4 years, I have worked on machine learning and generative AI, moving an idea all the way from a first sketch to production.
 
 Want to know more? Visit my [website](https://acampillos.github.io/).
 
